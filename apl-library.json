@@ -1,0 +1,20 @@
+{
+  "name": "htmltools",
+  "package": "htmltools",
+  "version": "1.0.0",
+  "title": "مكتبة htmltools — مكتبة htmltools للغة APL للغة APL",
+  "description": "مكتبة htmltools للغة APL. كلمات عربية للغة APL تلف حزمة htmltools.",
+  "entry": "htmltools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "htmltools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "htmltools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-htmltools"
+}
